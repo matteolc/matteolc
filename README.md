@@ -33,6 +33,8 @@ Senior software engineer at [Nearform](https://www.nearform.com), Milan. I ship 
 
 | status | service | what |
 | --- | --- | --- |
+| live | [atelier](https://github.com/matteolc/atelier) | Agentic workshop that generates design systems, and critiques its own work |
+| live | [compliance-copilot](https://github.com/matteolc/compliance-copilot) | WCAG 2.2 requirements matched to your product, then checked against your code |
 | live | [Palettebro](https://palettebro.com) | Color palette tool for the web |
 | live | [palettebro-packages](https://github.com/matteolc/palettebro-packages) | `@palettebro/generator` and `@palettebro/tailwind` |
 | live | [nextjs-rag](https://github.com/matteolc/nextjs-rag) | Next.js RAG demo with PostgreSQL |
